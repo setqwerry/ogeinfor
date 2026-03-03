@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ТЕМА</title>
+    <link rel="stylesheet" href="styles/proekt.css">
+</head>
+<body>
+        <div class= "header">
+            <a href= "index.html" class="nav-link">Основы</a>
+            <a href= "list2.html" class="nav-link">Cash</a>
+        </div>
+
+
+    <h1 class= "temka">
+        Задача Cash
+    </h1>
+
+        <div class="container">
+            <p class= "text"> Эта программа предназначена для расчета минимального количества монет, которые нужно выдать в качестве сдачи. Программа принимает на вход количество сдачи в центах и вычисляет, сколько монет каждого достоинства (25 центов, 10 центов, 5 центов и 1 цент) нужно выдать, чтобы сумма сдачи была минимальной.</p>
+
+            <img src="img/cash.png" alt="" class= "i">
+        </div>
+        <hr width="100%" size="2">
+
+
+        <div class="container">
+            <h2 class="by">Ввод данных </h2>
+            <img src="img/vvod.png" alt="" class= "i2">
+            <p class= "text">
+            Здесь программа запрашивает у пользователя ввод количества сдачи в центах и сохраняет это значение в переменной cash</p>
+        </div>
+        <hr width="100%" size="2">
+
+        <div class="container">
+            <h2 class="by">Ввод переменных </h2>
+            <img src="img/mon.png" alt="" class= "i2">
+            <p class= "text">
+            monetki - для подсчета общего количества монет. <br>
+quoter, dec, nikel, cent - для хранения номиналов монет (25 центов, 10 центов, 5 центов и 1 цент соответственно).</p>
+        </div>
+        <hr width="100%" size="2">
+
+        <div class="container">
+            <h2 class="by">Расчет количества монет </h2>
+            <img src="img/enderman.png" alt="" class= "i">
+            <p class= "text">
+            cash / quoter - количество монет по 25 центов. <br>
+(cash % quoter) / dec - количество монет по 10 центов.<br>
+(cash % quoter) % dec - остаток от деления на 10 центов.<br>
+((cash % quoter) % dec) / nikel - количество монет по 5 центов.<br>
+((cash % quoter) % dec) % nikel - остаток от деления на 5 центов.<br>
+(((cash % quoter) % dec) % nikel) / cent - количество монет по 1 цент.<br>
+(((cash % quoter) % dec) % nikel) % cent - остаток от деления на 1 цент.</p>
+        </div>
+        <hr width="100%" size="2">
+
+        <div class="container">
+            <h2 class="by">Вывод результата </h2>
+            <img src="img/vivod.png" alt="" class= "i2">
+            <p class= "text">
+            Программа выводит на экран общее количество монет, которое нужно выдать в качестве сдачи.</p>
+        </div>
+        <hr width="100%" size="2">
